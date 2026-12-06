@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-06 11:35",
+  "update_time": "2026-12-06 17:30",
   "data_published": "2026-12-04 17:00",
   "timezone": "Asia/Shanghai",
   "frequency": "daily_snapshot",
@@ -440,7 +440,7 @@
       "previous_price": 4830.0,
       "change_text": "-0.63%",
       "unit": "元/吨",
-      "spec": "用途分类:重交沥青"
+      "spec": "型号:70#"
     },
     {
       "name": "针叶木浆",
@@ -496,7 +496,7 @@
       "previous_price": 9.8,
       "change_text": "0.2%",
       "unit": "元/公斤",
-      "spec": "品种:外三元"
+      "spec": "体重:90-100kg"
     },
     {
       "name": "鸡蛋",
