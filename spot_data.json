@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-10 17:06",
+  "update_time": "2026-12-10 17:30",
   "data_published": "2026-12-10 17:00",
   "timezone": "Asia/Shanghai",
   "frequency": "daily_snapshot",
@@ -280,7 +280,7 @@
       "previous_price": 16711.33,
       "change_text": "-0.21%",
       "unit": "元/吨",
-      "spec": "品级:3"
+      "spec": "纤维长度(mm):28"
     },
     {
       "name": "PTA",
