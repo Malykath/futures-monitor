@@ -1,54 +1,65 @@
 {
-  "update_time": "2026-12-10 00:18",
-  "data_published": "2026-12-09 17:00",
+  "update_time": "2026-12-10 17:06",
+  "data_published": "2026-12-10 17:00",
   "timezone": "Asia/Shanghai",
   "frequency": "daily_snapshot",
   "source": "生意社(100ppi.com)现货快照",
   "source_url": "https://www.100ppi.com/xhb/",
-  "data_note": "每个交易日17:00左右发布现货成交参考价；各品种规格和单位不同，主程序仅在可比时计算基差。",
+  "data_note": "每个交易日17:00左右发布现货成交参考价；现货价取页面『当日价』列。各品种规格和单位不同，主程序仅在可比时计算基差。生意社现货表未收录纯碱、棕榈油、豆油、苯乙烯、硅铁、锰硅、苹果、红枣、花生、淀粉、不锈钢，对应字段保留0。",
   "varieties": {
     "PG": 6325.0,
     "J": 2070.0,
-    "ZC": 1024.75,
+    "ZC": 1026.0,
     "FU": 6975.0,
-    "SC": 82.29,
+    "SC": 82.01,
     "JM": 2071.25,
-    "UR": 1747.5,
+    "UR": 1752.5,
     "BZ": 7702.5,
-    "EG": 6500.0,
-    "SH": 568.0,
-    "MA": 3684.0,
-    "V": 5033.0,
+    "EG": 6283.33,
+    "SH": 590.0,
+    "MA": 3718.0,
+    "V": 5009.0,
     "BR": 16208.33,
-    "L": 9508.33,
-    "RU": 19716.67,
-    "PP": 10183.33,
-    "CF": 16711.33,
-    "TA": 6842.75,
+    "L": 9350.0,
+    "RU": 19825.0,
+    "PP": 10116.67,
+    "CF": 16676.17,
+    "TA": 6849.75,
     "CY": 23800.0,
-    "PB": 15705.0,
-    "ZN": 23729.0,
-    "NI": 116250.0,
-    "AL": 21400.0,
-    "SN": 327810.0,
-    "CU": 99325.0,
-    "BC": 99325.0,
-    "AG": 10660.0,
-    "AU": 806.42,
-    "HC": 3170.0,
-    "WR": 3375.0,
-    "RB": 3136.0,
-    "I": 658.89,
+    "PB": 15765.0,
+    "ZN": 23789.0,
+    "NI": 117616.67,
+    "AL": 20881.67,
+    "SN": 323400.0,
+    "CU": 98105.0,
+    "BC": 98105.0,
+    "AG": 10758.33,
+    "AU": 810.59,
+    "HC": 3158.0,
+    "WR": 3362.5,
+    "RB": 3129.0,
+    "I": 660.67,
     "FG": 12.25,
-    "BU": 4402.5,
+    "BU": 4387.5,
     "SP": 4750.0,
-    "C": 2178.57,
-    "M": 3240.0,
-    "SR": 5143.33,
+    "C": 2177.14,
+    "M": 3256.0,
+    "SR": 5110.0,
     "A": 5084.0,
-    "OI": 10414.0,
-    "LH": 9.62,
-    "JD": 7.82
+    "OI": 10494.0,
+    "LH": 9.57,
+    "JD": 7.7,
+    "SA": 0,
+    "P": 0,
+    "Y": 0,
+    "EB": 0,
+    "SF": 0,
+    "SM": 0,
+    "AP": 0,
+    "CJ": 0,
+    "PK": 0,
+    "CS": 0,
+    "SS": 0
   },
   "kg_unit_varieties": [
     "LH",
@@ -58,10 +69,10 @@
     {
       "name": "液化气",
       "spot_price": 6325.0,
-      "previous_price": 6300.0,
-      "change_text": "0.4%",
+      "previous_price": 6325.0,
+      "change_text": "0%",
       "unit": "元/吨",
-      "spec": "民用气"
+      "spec": "分类:民用气"
     },
     {
       "name": "焦炭",
@@ -69,135 +80,223 @@
       "previous_price": 2070.0,
       "change_text": "0%",
       "unit": "元/吨",
-      "spec": "准一级冶金焦"
+      "spec": "等级:准一级冶金焦"
     },
     {
       "name": "动力煤",
-      "spot_price": 1024.75,
-      "previous_price": 1024.5,
-      "change_text": "0.02%",
+      "spot_price": 1026.0,
+      "previous_price": 1024.75,
+      "change_text": "0.12%",
       "unit": "元/吨",
-      "spec": "5500Kcal/kg"
+      "spec": "发热量:5500Kcal/kg"
     },
     {
       "name": "燃料油",
       "spot_price": 6975.0,
-      "previous_price": 7012.5,
-      "change_text": "-0.54%",
+      "previous_price": 6975.0,
+      "change_text": "0%",
       "unit": "元/吨",
-      "spec": "180CST"
+      "spec": "型号:180CST"
+    },
+    {
+      "name": "汽油",
+      "spot_price": 8487.29,
+      "previous_price": 8407.86,
+      "change_text": "0.94%",
+      "unit": "元/吨",
+      "spec": "牌号:92#"
+    },
+    {
+      "name": "柴油",
+      "spot_price": 7902.71,
+      "previous_price": 7986.43,
+      "change_text": "-1.06%",
+      "unit": "元/吨",
+      "spec": "牌号:0#"
+    },
+    {
+      "name": "液化天然气",
+      "spot_price": 5822.0,
+      "previous_price": 5946.0,
+      "change_text": "-2.13%",
+      "unit": "元/吨",
+      "spec": "类别:液化天然气"
     },
     {
       "name": "WTI原油",
-      "spot_price": 82.29,
-      "previous_price": 81.59,
-      "change_text": "0.85%",
+      "spot_price": 82.01,
+      "previous_price": 82.29,
+      "change_text": "-0.34%",
       "unit": "美元/桶",
-      "spec": "WTI原油"
+      "spec": "种类:WTI原油"
     },
     {
       "name": "炼焦煤",
       "spot_price": 2071.25,
-      "previous_price": 2046.25,
-      "change_text": "1.21%",
+      "previous_price": 2071.25,
+      "change_text": "0%",
       "unit": "元/吨",
-      "spec": "焦煤"
+      "spec": "类别:焦煤"
     },
     {
       "name": "尿素",
-      "spot_price": 1747.5,
-      "previous_price": 1745.0,
-      "change_text": "0.14%",
+      "spot_price": 1752.5,
+      "previous_price": 1747.5,
+      "change_text": "0.29%",
       "unit": "元/吨",
-      "spec": "农业用"
+      "spec": "用途:农业用"
     },
     {
       "name": "纯苯",
       "spot_price": 7702.5,
-      "previous_price": 7663.33,
-      "change_text": "0.51%",
+      "previous_price": 7702.5,
+      "change_text": "0%",
       "unit": "元/吨",
-      "spec": "优级品"
+      "spec": "质量等级:优级品"
+    },
+    {
+      "name": "醋酸",
+      "spot_price": 3216.67,
+      "previous_price": 3206.67,
+      "change_text": "0.31%",
+      "unit": "元/吨",
+      "spec": "含量(CH3COOH),w/%:≥99.8%"
     },
     {
       "name": "乙二醇",
-      "spot_price": 6500.0,
+      "spot_price": 6283.33,
       "previous_price": 6500.0,
-      "change_text": "0%",
+      "change_text": "-3.45%",
       "unit": "元/吨",
-      "spec": "≥99.9% 聚酯级"
+      "spec": "含量:≥99.9% 聚酯级"
     },
     {
       "name": "烧碱",
-      "spot_price": 568.0,
+      "spot_price": 590.0,
       "previous_price": 568.0,
+      "change_text": "3.73%",
+      "unit": "元/吨",
+      "spec": "规格:32%液碱"
+    },
+    {
+      "name": "硫磺",
+      "spot_price": 4751.75,
+      "previous_price": 4826.75,
+      "change_text": "-1.58%",
+      "unit": "元/吨",
+      "spec": "形态:颗粒硫磺"
+    },
+    {
+      "name": "DOP",
+      "spot_price": 9609.17,
+      "previous_price": 9609.17,
       "change_text": "0%",
       "unit": "元/吨",
-      "spec": "32%液碱"
+      "spec": "等级:一级品"
+    },
+    {
+      "name": "钛白粉",
+      "spot_price": 13540.0,
+      "previous_price": 13540.0,
+      "change_text": "0%",
+      "unit": "元/吨",
+      "spec": "晶型:金红石型(R2型)"
     },
     {
       "name": "甲醇",
-      "spot_price": 3684.0,
-      "previous_price": 3718.0,
-      "change_text": "-0.92%",
+      "spot_price": 3718.0,
+      "previous_price": 3684.0,
+      "change_text": "0.91%",
       "unit": "元/吨",
-      "spec": "工业甲醇"
+      "spec": "种类:工业甲醇"
+    },
+    {
+      "name": "聚合MDI",
+      "spot_price": 17866.67,
+      "previous_price": 17866.67,
+      "change_text": "0%",
+      "unit": "元/吨",
+      "spec": "种类:聚合MDI"
+    },
+    {
+      "name": "PA6",
+      "spot_price": 13500.0,
+      "previous_price": 13500.0,
+      "change_text": "0%",
+      "unit": "元/吨",
+      "spec": "粘度:中粘:2.75-2.85"
     },
     {
       "name": "PVC",
-      "spot_price": 5033.0,
-      "previous_price": 5035.0,
-      "change_text": "-0.04%",
+      "spot_price": 5009.0,
+      "previous_price": 5033.0,
+      "change_text": "-0.48%",
       "unit": "元/吨",
-      "spec": "SG5"
+      "spec": "牌号:SG5"
+    },
+    {
+      "name": "PET",
+      "spot_price": 8603.25,
+      "previous_price": 8547.08,
+      "change_text": "0.65%",
+      "unit": "元/吨",
+      "spec": "用途级别:水瓶级"
     },
     {
       "name": "丁苯橡胶",
       "spot_price": 16208.33,
-      "previous_price": 16158.33,
-      "change_text": "0.31%",
+      "previous_price": 16208.33,
+      "change_text": "0%",
       "unit": "元/吨",
-      "spec": "1502"
+      "spec": "牌号:1502"
     },
     {
       "name": "LLDPE",
-      "spot_price": 9508.33,
-      "previous_price": 9625.0,
-      "change_text": "-1.23%",
+      "spot_price": 9350.0,
+      "previous_price": 9508.33,
+      "change_text": "-1.69%",
       "unit": "元/吨",
-      "spec": "7042"
+      "spec": "牌号:7042"
     },
     {
       "name": "天然橡胶",
-      "spot_price": 19716.67,
-      "previous_price": 19750.0,
-      "change_text": "-0.17%",
+      "spot_price": 19825.0,
+      "previous_price": 19716.67,
+      "change_text": "0.55%",
       "unit": "元/吨",
-      "spec": "标准胶"
+      "spec": "类别:标准胶"
     },
     {
       "name": "PP(拉丝)",
-      "spot_price": 10183.33,
-      "previous_price": 10516.67,
-      "change_text": "-3.27%",
+      "spot_price": 10116.67,
+      "previous_price": 10183.33,
+      "change_text": "-0.66%",
       "unit": "元/吨",
-      "spec": "L5E89"
+      "spec": "牌号:L5E89"
     },
     {
       "name": "皮棉",
-      "spot_price": 16711.33,
-      "previous_price": 16721.0,
-      "change_text": "-0.06%",
+      "spot_price": 16676.17,
+      "previous_price": 16711.33,
+      "change_text": "-0.21%",
       "unit": "元/吨",
-      "spec": "28"
+      "spec": "品级:3"
     },
     {
       "name": "PTA",
-      "spot_price": 6842.75,
-      "previous_price": 6821.25,
-      "change_text": "0.31%",
+      "spot_price": 6849.75,
+      "previous_price": 6842.75,
+      "change_text": "0.1%",
       "unit": "元/吨",
-      "spec": "优等品"
+      "spec": "等级:优等品"
+    },
+    {
+      "name": "涤纶POY",
+      "spot_price": 8923.33,
+      "previous_price": 8923.33,
+      "change_text": "0%",
+      "unit": "元/吨",
+      "spec": "分类:熔体纺"
     },
     {
       "name": "棉纱32S",
@@ -205,103 +304,127 @@
       "previous_price": 23800.0,
       "change_text": "0%",
       "unit": "元/吨",
-      "spec": "32S"
+      "spec": "纱支:32S"
     },
     {
       "name": "铅",
-      "spot_price": 15705.0,
-      "previous_price": 15755.0,
-      "change_text": "-0.32%",
+      "spot_price": 15765.0,
+      "previous_price": 15705.0,
+      "change_text": "0.38%",
       "unit": "元/吨",
-      "spec": "1#铅锭"
+      "spec": "品名:1#铅锭"
     },
     {
       "name": "锌",
-      "spot_price": 23729.0,
-      "previous_price": 23974.0,
-      "change_text": "-1.03%",
+      "spot_price": 23789.0,
+      "previous_price": 23729.0,
+      "change_text": "0.25%",
       "unit": "元/吨",
-      "spec": "0#锌锭"
+      "spec": "品名:0#锌锭"
     },
     {
       "name": "镍",
-      "spot_price": 116250.0,
-      "previous_price": 117466.67,
-      "change_text": "-1.05%",
+      "spot_price": 117616.67,
+      "previous_price": 116250.0,
+      "change_text": "1.16%",
       "unit": "元/吨",
-      "spec": "1#镍"
+      "spec": "品名:1#镍"
     },
     {
       "name": "铝",
-      "spot_price": 21400.0,
-      "previous_price": 21513.33,
-      "change_text": "-0.53%",
+      "spot_price": 20881.67,
+      "previous_price": 21400.0,
+      "change_text": "-2.48%",
       "unit": "元/吨",
-      "spec": "重熔用铝锭"
+      "spec": "品名:重熔用铝锭"
     },
     {
       "name": "锡",
-      "spot_price": 327810.0,
-      "previous_price": 330780.0,
-      "change_text": "-0.91%",
+      "spot_price": 323400.0,
+      "previous_price": 327810.0,
+      "change_text": "-1.36%",
       "unit": "元/吨",
-      "spec": "1#锡锭"
+      "spec": "品名:1#锡锭"
     },
     {
       "name": "铜",
-      "spot_price": 99325.0,
-      "previous_price": 100353.33,
-      "change_text": "-1.04%",
+      "spot_price": 98105.0,
+      "previous_price": 99325.0,
+      "change_text": "-1.24%",
       "unit": "元/吨",
-      "spec": "1#电解铜"
+      "spec": "品名:1#电解铜"
     },
     {
       "name": "白银",
-      "spot_price": 10660.0,
-      "previous_price": 10840.33,
-      "change_text": "-1.69%",
+      "spot_price": 10758.33,
+      "previous_price": 10660.0,
+      "change_text": "0.91%",
       "unit": "元/千克",
-      "spec": "1#白银"
+      "spec": "品名:1#白银"
     },
     {
       "name": "黄金",
-      "spot_price": 806.42,
-      "previous_price": 810.86,
-      "change_text": "-0.55%",
+      "spot_price": 810.59,
+      "previous_price": 806.42,
+      "change_text": "0.51%",
       "unit": "元/克",
-      "spec": "99.99"
+      "spec": "Au不小于(%):99.99"
     },
     {
       "name": "热轧板卷",
-      "spot_price": 3170.0,
+      "spot_price": 3158.0,
       "previous_price": 3170.0,
+      "change_text": "-0.38%",
+      "unit": "元/吨",
+      "spec": "品种:普热轧板卷"
+    },
+    {
+      "name": "中厚板",
+      "spot_price": 3152.0,
+      "previous_price": 3162.0,
+      "change_text": "-0.32%",
+      "unit": "元/吨",
+      "spec": "品种:普中板"
+    },
+    {
+      "name": "无缝管",
+      "spot_price": 3884.0,
+      "previous_price": 3884.0,
       "change_text": "0%",
       "unit": "元/吨",
-      "spec": "普热轧板卷"
+      "spec": "材质:20#"
+    },
+    {
+      "name": "冷轧板",
+      "spot_price": 3625.0,
+      "previous_price": 3625.0,
+      "change_text": "0%",
+      "unit": "元/吨",
+      "spec": "牌号:DC01"
     },
     {
       "name": "线材",
-      "spot_price": 3375.0,
-      "previous_price": 3382.5,
-      "change_text": "-0.22%",
+      "spot_price": 3362.5,
+      "previous_price": 3375.0,
+      "change_text": "-0.37%",
       "unit": "元/吨",
-      "spec": "高线"
+      "spec": "品种:高线"
     },
     {
       "name": "螺纹钢",
-      "spot_price": 3136.0,
-      "previous_price": 3137.34,
-      "change_text": "-0.04%",
+      "spot_price": 3129.0,
+      "previous_price": 3136.0,
+      "change_text": "-0.22%",
       "unit": "元/吨",
-      "spec": "Ⅲ级螺纹钢"
+      "spec": "品种:Ⅲ级螺纹钢"
     },
     {
       "name": "铁矿石(澳)",
-      "spot_price": 658.89,
-      "previous_price": 657.22,
-      "change_text": "0.25%",
+      "spot_price": 660.67,
+      "previous_price": 658.89,
+      "change_text": "0.27%",
       "unit": "元/吨",
-      "spec": "PB粉"
+      "spec": "品种:PB粉"
     },
     {
       "name": "玻璃",
@@ -309,15 +432,15 @@
       "previous_price": 12.25,
       "change_text": "0%",
       "unit": "元/平方米",
-      "spec": "浮法玻璃"
+      "spec": "类型:浮法玻璃"
     },
     {
       "name": "沥青",
-      "spot_price": 4402.5,
+      "spot_price": 4387.5,
       "previous_price": 4402.5,
-      "change_text": "0%",
+      "change_text": "-0.34%",
       "unit": "元/吨",
-      "spec": "重交沥青"
+      "spec": "用途分类:重交沥青"
     },
     {
       "name": "针叶木浆",
@@ -325,31 +448,31 @@
       "previous_price": 4750.0,
       "change_text": "0%",
       "unit": "元/吨",
-      "spec": "针叶木浆"
+      "spec": "分类:针叶木浆"
     },
     {
       "name": "玉米",
-      "spot_price": 2178.57,
-      "previous_price": 2185.71,
-      "change_text": "-0.33%",
+      "spot_price": 2177.14,
+      "previous_price": 2178.57,
+      "change_text": "-0.07%",
       "unit": "元/吨",
-      "spec": "黄玉米"
+      "spec": "品种:黄玉米"
     },
     {
       "name": "豆粕",
-      "spot_price": 3240.0,
-      "previous_price": 3228.0,
-      "change_text": "0.37%",
+      "spot_price": 3256.0,
+      "previous_price": 3240.0,
+      "change_text": "0.49%",
       "unit": "元/吨",
-      "spec": "饲料用"
+      "spec": "用途:饲料用"
     },
     {
       "name": "白糖",
-      "spot_price": 5143.33,
-      "previous_price": 5176.67,
+      "spot_price": 5110.0,
+      "previous_price": 5143.33,
       "change_text": "-0.65%",
       "unit": "元/吨",
-      "spec": "一级品"
+      "spec": "等级:一级品"
     },
     {
       "name": "大豆",
@@ -357,31 +480,31 @@
       "previous_price": 5084.0,
       "change_text": "0%",
       "unit": "元/吨",
-      "spec": "黄大豆"
+      "spec": "分类:黄大豆"
     },
     {
       "name": "菜籽油",
-      "spot_price": 10414.0,
-      "previous_price": 10570.0,
-      "change_text": "-1.5%",
+      "spot_price": 10494.0,
+      "previous_price": 10414.0,
+      "change_text": "0.76%",
       "unit": "元/吨",
-      "spec": "三级"
+      "spec": "等级:三级"
     },
     {
       "name": "生猪",
-      "spot_price": 9.62,
-      "previous_price": 9.7,
-      "change_text": "-0.83%",
+      "spot_price": 9.57,
+      "previous_price": 9.62,
+      "change_text": "-0.52%",
       "unit": "元/公斤",
-      "spec": "外三元"
+      "spec": "品种:外三元"
     },
     {
       "name": "鸡蛋",
-      "spot_price": 7.82,
-      "previous_price": 7.88,
-      "change_text": "-0.77%",
+      "spot_price": 7.7,
+      "previous_price": 7.82,
+      "change_text": "-1.56%",
       "unit": "元/公斤",
-      "spec": "褐壳"
+      "spec": "颜色:褐壳"
     }
   ]
 }
